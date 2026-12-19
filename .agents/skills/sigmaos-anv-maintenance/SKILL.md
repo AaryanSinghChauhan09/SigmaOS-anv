@@ -1,6 +1,6 @@
 ---
 name: sigmaos-anv-maintenance
-description: Maintain SigmaOS-anv (system): ANV
+description: "Maintain SigmaOS-anv (system): ANV"
 ---
 
 # SigmaOS-anv Maintenance & Parity Skill
