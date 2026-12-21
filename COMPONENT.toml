@@ -7,7 +7,7 @@ description = "Intel ANV Vulkan driver model — PCI device-ID to GPU generation
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-anv"]
 depends_on = []
 
 [maturity]
