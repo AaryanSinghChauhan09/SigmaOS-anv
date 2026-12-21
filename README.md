@@ -1,6 +1,6 @@
 # SigmaOS-anv
 
-- **Description:** ANV
+- **Description:** Intel ANV Vulkan driver model — PCI device-ID to GPU generation tables
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~418 non-empty LOC
 - **Tests:** `tests/` present
