@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-anv
 - **Description:** ANV
-- **Implementation:** Rust crate — 3 source file(s), ~418 LOC
+- **Implementation:** Rust — 4 source file(s), ~428 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs(readme): regenerate from component state + real CLI usage (2026-12-21)
+- **Last commit:** docs(readme): regenerate — Quick start + What's next sections (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
