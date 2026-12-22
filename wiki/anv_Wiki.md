@@ -4,7 +4,7 @@ ANV
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-anv`
 - **Maturity:** Implemented
 - **Language:** rust
 
