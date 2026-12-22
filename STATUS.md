@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** ANV
+- **Description:** Intel ANV Vulkan driver model — PCI device-ID to GPU generation tables
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-anv` · Version `0.1.0` · Kind `graphics` · Category `Graphics`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
