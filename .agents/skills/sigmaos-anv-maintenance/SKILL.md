@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-anv` code, tests, manifests, or docum
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-anv" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
